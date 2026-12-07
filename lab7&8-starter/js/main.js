@@ -47,7 +47,7 @@ function priceLabel(price){
     if (price <= 0){
         return("Free")
     } 
-    else if (price <= 5){
+    else if (price < 5){
         return("Under $5")
     }
     else{
@@ -62,10 +62,10 @@ function cardHTML(item){
         <div class ="col-12 col-md-6 col-lg-4">
             <div class="card h-100">
                 <div class="card-body d-flex flex-column">
-                    <h3 class="card-title">${items.title}</h3>
-                    <p>${items.category} · ${priceLabel(items.price)}</p>
+                    <h3 class="card-title">${item.title}</h3>
+                    <p>${item.category} · ${priceLabel(item.price)}</p>
                     <button type="button" class="btn-solid theme-primary mt-auto save-btn"
-                    data-id="${t.id}" aria-pressed="false">Save</button>
+                    data-id="${item.id}" aria-pressed="false">Save</button>
                 </div>
             </div>
         </div>`;
