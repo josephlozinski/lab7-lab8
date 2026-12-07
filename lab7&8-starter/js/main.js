@@ -27,10 +27,15 @@ noteBtn.addEventListener("click",() =>{
 // - Dark mode button (#themeBtn): switch data-bs-theme on <html>
 //   between "light" and "dark", change its text, and update aria-pressed.
 
+const themeBtn = document.querySelector("#themeBtn");
+
+themeBtn.addEventListener("click", () =>{
+
+    const root = document.documentElement;
+    const goDark = root.getAttribute("data-bs-theme") !
 
 
-const themeBtn = document.querySelector("#pageTitle");
-
+})
 
 
 // PART C: CARDS FROM THE ARRAY
