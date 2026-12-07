@@ -71,3 +71,28 @@ function cardHTML(item){
         </div>`;
 
 }
+
+const tourList = document.querySelector("#tourList");
+const savedCount = document.querySelector("#savedCount");
+
+tourList.innerHTML = items.map(cardHTML).join("");
+
+tourList.addEventListener("click", (event) =>{
+
+    const btn = event.target.closest(".save-btn");
+    if (!btn) return;
+
+    const isSaved = btn.classList.toggle("is-saved");
+    btn.textContent = isSaved ? "Saved" : "Save";
+    btn.setAttribute("aria-pressed", String(isSaved));
+
+    savedCount.textContent = tourList.querySelectorAll(".is-saved").length
+
+
+})
+
+
+
+
+
+
